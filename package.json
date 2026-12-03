@@ -1,0 +1,55 @@
+{
+  "name": "arin-rdap-ip-org-lookup-mcp",
+  "version": "1.0.0",
+  "description": "Live ARIN RDAP lookup for IPv4/IPv6 network allocations, ASN registrations, organization entities, and abuse contacts over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/arin-rdap-ip-org-lookup-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/arin-rdap-ip-org-lookup-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/arin-rdap-ip-org-lookup-mcp/",
+  "bin": {
+    "arin-rdap-ip-org-lookup-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "arin",
+    "rdap",
+    "whois",
+    "asn",
+    "ip-lookup",
+    "threat-intelligence",
+    "abuse-contact",
+    "cloudflare-workers"
+  ]
+}

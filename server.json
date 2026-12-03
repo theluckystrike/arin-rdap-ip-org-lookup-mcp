@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/arin-rdap-ip-org-lookup-mcp",
+  "title": "ARIN RDAP IP and Org Lookup MCP",
+  "description": "Live ARIN RDAP lookups for IPv4/IPv6 ranges, ASNs, organizations, entity handles, and abuse contacts.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/arin-rdap-ip-org-lookup-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/arin-rdap-ip-org-lookup-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arin-rdap-ip-org-lookup-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
